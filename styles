@@ -1,0 +1,79 @@
+:root {
+  --ocean-blue:#0077B6;
+  --turquoise:#00BFD8;
+  --sand:#F4E1C1;
+  --sunset:#F76C5E;
+  --navy:#1B263B;
+  --white:#FAFAFA;
+  font-family: "Poppins", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--navy);
+  background: linear-gradient(to right, #00bfd8, #f4e1c1);
+}
+
+header, nav, main, footer {
+  padding: 1rem;
+}
+
+h1, h2, h3 {
+  font-family: "Pacifico", cursive;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: bold;
+}
+
+#plan-your-trip,
+#about-your-destination {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.plan {
+  background: var(--turquoise);
+  padding: 1rem;
+  text-align: center;
+  border-radius: 1rem;
+}
+
+.plan a {
+  display: block;
+  background: var(--sunset);
+  color: var(--navy);
+  padding: .75rem;
+  margin-top: 1rem;
+  border-radius: 0 0 1rem 1rem;
+}
+
+footer {
+  background: var(--navy);
+  color: var(--white);
+}
+
+footer a {
+  color: var(--white);
+}
+
+#submit {
+  background: var(--sunset);
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  padding: .75rem;
+}
